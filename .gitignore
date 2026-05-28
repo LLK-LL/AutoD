@@ -1,0 +1,8 @@
+.venv/
+.idea/
+build/
+__pycache__/
+*.pyc
+
+autod_video/__pycache__/
+
